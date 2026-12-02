@@ -5,8 +5,6 @@
   title: "Officer, Senior Quantitative Analytics & Model Development Analyst"
   type: research
   place: "PNC Bank"
-  logo: /assets/img/logos/pnc.png
-  logo_wide: true
 
 - when: "Aug 2021 – Sep 2026"
   title: "Ph.D. in Quantitative Biomedicine"
@@ -19,8 +17,6 @@
   title: "Machine Learning Intern"
   type: research
   place: "EIMplus"
-  logo: /assets/img/logos/eimplus.png
-  logo_wide: true
 
 - when: "Jan 2026"
   title: "First-author paper published in Genes"
