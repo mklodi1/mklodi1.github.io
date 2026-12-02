@@ -900,3 +900,6 @@ body { border-top: 6px solid var(--link); }
   .journey-logo.journey-logo-wide { width: 76px; height: 24px; }
   .journey-card:has(.journey-logo-wide) { padding-right: 5.6rem; }
 }
+/* job cards match the education cards */
+.journey-research .journey-card { background: #fff; padding: 1.1rem 1.25rem; }
+.journey-research .journey-title { font-size: 1.15rem; font-weight: 600; color: #1F2A35; }

@@ -15,11 +15,6 @@
   detail: "Presidential Fellowship"
   logo: /assets/img/logos/rutgers.png
 
-- when: "Aug 2021 – Sep 2026"
-  title: "Graduate Research Assistant, Xing Lab"
-  type: research
-  place: "Rutgers University – Department of Genetics"
-
 - when: "Aug 2025 – May 2026"
   title: "Machine Learning Intern"
   type: research
@@ -33,16 +28,6 @@
   title: "Co-author paper published in Frontiers in Genetics"
   type: paper
 
-- when: "Aug 2020 – Aug 2021"
-  title: "Senior Research Assistant, Joh Lab"
-  type: research
-  place: "Virginia Commonwealth University – Department of Biophysics"
-
-- when: "May 2020 – Aug 2021"
-  title: "Undergraduate Research Assistant, Uetz Lab"
-  type: research
-  place: "Virginia Commonwealth University Center for the Study of Biological Complexity"
-
 - when: "Aug 2017 – May 2021"
   title: "B.S. in Bioinformatics"
   type: education
@@ -53,8 +38,3 @@
 - when: "Apr 2021"
   title: "Co-author paper published in Proteomes"
   type: paper
-
-- when: "May 2018 – Apr 2019"
-  title: "Undergraduate Research Assistant, Guruli Lab"
-  type: research
-  place: "Massey Cancer Center"
