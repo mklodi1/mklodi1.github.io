@@ -1,7 +1,7 @@
 # "Timeline" section on the home page, ordered by completion date, most recent first.
 # Fields: when, title, type (education, research or paper), place (optional), detail (optional),
 # logo (optional): an image in assets/img/logos/, shown when the plane reaches the card.
-- when: "2026 – Present"
+- when: "Dec 2026 – Present"
   title: "Senior Quantitative Analytics & Model Development Analyst"
   type: research
   place: "PNC Bank"
