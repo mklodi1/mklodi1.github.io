@@ -19,6 +19,8 @@
   title: "Machine Learning Intern"
   type: research
   place: "EIMplus"
+  logo: /assets/img/logos/eimplus.png
+  logo_wide: true
 
 - when: "Jan 2026"
   title: "First-author paper published in Genes"
